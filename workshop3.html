@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Workshop 3: Grouped Form (Advanced)</title>
+  </head>
+  <body>
+    <section>
+      <form
+        id="register-workshop-foem"
+        method="post"
+        action="/register/workshop"
+      >
+        <h1>ฟอร์มสมัครเข้า่วมเวิร์กช็อป</h1>
+        <fieldset>
+          <legend>ข้อมูลผู้สมัคร</legend>
+          <label for="regisName">ชื่อ-นามสกุล</label>
+          <input
+            type="text"
+            name="regisName"
+            id="regisName"
+            placeholder="กรอกชื่อ-นาทสกุล"
+            required
+          />
+
+          <label for="experience">ประสบการณ์</label>
+          <select name="experience" id="experience" required>
+            <option value="">---เลือกระดับ---</option>
+            <option value="beginner">Beginner</option>
+            <option value="intermediate">Intermediate</option>
+            <option value="advanced">Advanced</option>
+          </select>
+        </fieldset>
+
+        <fieldset>
+          <legend>ข้อมูลติดต่อ</legend>
+          <label for="contact-email">อีเมล</label>
+          <input
+            id="contact-email"
+            name="contact-email"
+            type="email"
+            placeholder="กรอกอีเมล"
+            required
+          />
+          <label for="contact-phone">เบอร์โทรศัพท์</label>
+          <input
+            id="contact-phone"
+            name="contact-phone"
+            type="tel"
+            placeholder="กรอกเบอร์โทรศัพท์"
+            required
+          />
+        </fieldset>
+
+        <fieldset>
+          <legend>ความต้องการเพิ่มเติม</legend>
+          <label for="goal">เป้าหมายของคุณ</label>
+          <textarea
+            name="goal"
+            id="goal"
+            required
+            placeholder="กรอกเป้าหมายของคุณ"
+          ></textarea>
+        </fieldset>
+
+        <fieldset>
+          <button type="submit">ส่งใบสมัคร</button>
+        </fieldset>
+      </form>
+    </section>
+
+    <section>
+      <a href="index.html">กลับหน้าหลัก</a>
+    </section>
+  </body>
+</html>

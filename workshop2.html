@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Workshop 2: Form Attributes</title>
+  </head>
+  <body>
+    <section>
+      <form id="profile-form" action="/profile/submit" method="post">
+        <h1>ข้อมูลผู้เรียน</h1>
+
+        <label for="username">ชื่อผู้ใช้</label>
+        <input
+          id="username"
+          name="username"
+          type="text"
+          placeholder="เช่น sara_dev"
+          required
+        />
+
+        <label for="study-program">สายการเรียน</label>
+        <select name="study-program" id="study-program" required>
+          <option value="">---เลือกสายการเรียน---</option>
+          <option value="frontend">Frontend</option>
+          <option value="backend">Backend</option>
+          <option value="fullstack">Fullstack</option>
+        </select>
+
+        <label for="about">แนะนำตัว</label>
+        <textarea
+          name="about"
+          id="about"
+          placeholder="บอกเป้าหมายการเรียนของคุณ"
+          required
+        ></textarea>
+
+        <button type="submit">บันทึกโปรไฟล์</button>
+      </form>
+    </section>
+
+    <section>
+      <a href="index.html">กลับหน้าหลัก</a>
+    </section>
+  </body>
+</html>
